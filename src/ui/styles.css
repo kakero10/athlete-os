@@ -1,0 +1,27 @@
+:root{--night:#1b1033;--plum:#3b1d5c;--pink:#ff4f9a;--orange:#ff9a5a;--text:#fff4fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font:16px/1.8 Vazirmatn,Tahoma,sans-serif;background:var(--night)}
+main{max-width:640px;margin:auto;padding-bottom:96px}
+section h1{margin:0;padding:56px 20px 20px;font-size:40px;background:linear-gradient(170deg,var(--pink),var(--orange));color:var(--night);border-radius:0 0 0 72px}
+section p{padding:0 20px}
+.date{color:var(--orange);font-size:20px}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:var(--plum);padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;text-align:center;padding:16px 0;color:var(--text);text-decoration:none;border-top:3px solid transparent}
+nav a.active{border-top-color:var(--pink);color:var(--orange)}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:-4px}
+.form{display:flex;flex-direction:column;gap:14px;padding:20px}
+.form label{display:flex;flex-direction:column;gap:4px}
+input,textarea,button{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid var(--plum);background:#2a1748;color:var(--text)}
+textarea{min-height:80px}
+button{background:var(--pink);color:var(--night);font-weight:700;border:0}
+select{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid var(--plum);background:#2a1748;color:var(--text)}
+input,select,textarea{width:100%;min-width:0;color-scheme:dark}
+article{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-bottom:1px solid var(--plum)}
+.row{display:flex;gap:8px;align-items:flex-end}.row>*{flex:1;min-width:0}.row>[aria-label]{flex:0}
+button.ghost{background:transparent;color:var(--text);border:1px solid var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.grid button{padding:4px 0;min-height:52px;background:#2a1748;color:var(--text);display:flex;flex-direction:column;align-items:center}
+.grid button[aria-pressed=true]{outline:2px solid var(--orange)}
+.grid i{font-style:normal;font-size:11px;color:var(--orange)}
+.form p{margin:0;padding:0}.form .warn{padding:10px 14px;border-inline-start:4px solid var(--orange);background:#2a1748}
+a.item{color:var(--text)}
